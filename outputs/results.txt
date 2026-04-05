@@ -1,0 +1,22 @@
+SUDOS - Smart Urban Delivery Optimization System
+============================================================
+
+Agent Assignments:
+Agent 1: [2, 5, 8]
+Agent 2: [3, 6, 9]
+Agent 3: [4, 7]
+
+--- GREEDY RESULTS ---
+Agent 1: Route=[0, 2, 5, 8, 0] Cost=40 Runtime=0.000015s
+Agent 2: Route=[0, 3, 6, 9, 0] Cost=34 Runtime=0.000005s
+Agent 3: Route=[0, 4, 7, 0] Cost=38 Runtime=0.000010s
+
+--- DP RESULTS ---
+Agent 1: Route=[0, 2, 5, 8, 0] Cost=40 Runtime=0.000044s
+Agent 2: Route=[0, 3, 6, 9, 0] Cost=34 Runtime=0.000026s
+Agent 3: Route=[0, 4, 7, 0] Cost=38 Runtime=0.000015s
+
+--- HEURISTIC RESULTS ---
+Agent 1: Route=[0, 8, 5, 2, 0] Cost=40 Runtime=0.000014s
+Agent 2: Route=[0, 9, 6, 3, 0] Cost=34 Runtime=0.000007s
+Agent 3: Route=[0, 7, 4, 0] Cost=38 Runtime=0.000004s

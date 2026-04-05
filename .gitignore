@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.env
+venv/
+.venv/
+outputs/charts/
+outputs/graphs/
+report/*.pdf
+ppt/*.pptx
+demo/*.mp4
